@@ -57,6 +57,8 @@ for model in filter(lambda model: 'crowdanki_uuid' in model,
     else:
         uuids.append(cu)
 
+```
+
 </details>
 
 
