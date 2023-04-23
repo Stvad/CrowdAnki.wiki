@@ -12,4 +12,7 @@ Please feel free to contribute anything from the above categories or anything el
 
 ## Structure
 
-We're not yet sure about the best structure for the wiki, so please feel free to create new pages as you feel fit (or, if in doubt — or if you have suggestions! — open a new issue in the main repo).  Please don't be offended if we end up moving things around, though.  (We won't delete anything unless it's extremely out-dated or actively misleading.)
+~We're not yet sure about the best structure for the wiki, so please feel free to create new pages as you feel fit (or, if in doubt — or if you have suggestions! — open a new issue in the main repo).  Please don't be offended if we end up moving things around, though.  (We won't delete anything unless it's extremely out-dated or actively misleading.)~
+
+Currently, the Wiki is only directly editable by "collaborators" of the repository, so if you have suggestions of changes to the Wiki, please open an issue!
+
